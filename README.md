@@ -15,13 +15,12 @@ The Rust crate supplies the source tables to the registry at build time.
 Pin the crate to a revision. The consuming registry provides the types that
 interpret the tables. It also checks the consistency of the relationships.
 
-## Provenance and licences
+## Provenance and licence
 
 The tables come from
 [tcl-lsp revision `bbe237a`](https://github.com/bitwisecook/tcl-lsp/tree/bbe237a2048ed8ca204ecefe3d18601ee617b297/rust/tcl-registry/src).
-The source files retain their copyright and
-[AGPL-3.0-or-later licence](LICENSES/AGPL-3.0-or-later.txt).
-The crate wrapper uses the [MIT licence](LICENSE).
+The tables retain their copyright. All source in this repository uses the
+[MIT licence](LICENSE).
 
 A HUD filter in the virtual-server view is an attached profile. The profile
 and event tables give its layer, side and event requirements. The consumer
