@@ -23,9 +23,12 @@ The source files retain their copyright and
 [AGPL-3.0-or-later licence](LICENSES/AGPL-3.0-or-later.txt).
 The crate wrapper uses the [MIT licence](LICENSE).
 
-The public profile and event tables do not include raw device captures or
-vendor binary data. HUD filter evidence still needs review before it becomes
-part of the shared map.
+A HUD filter in the virtual-server view is an attached profile. The profile
+and event tables give its layer, side and event requirements. The consumer
+combines those facts with the configured profile paths and iRule handlers.
+The original [HUD chain implementation](https://github.com/bitwisecook/tcl-lsp/blob/29a666b7ee/rust/tcl-bigip/src/hud_chain.rs)
+documents that boundary. The tables here contain no raw device captures or
+vendor binary data.
 
 ## Use a pinned map
 
