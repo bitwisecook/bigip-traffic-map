@@ -1,0 +1,9 @@
+[package]
+name = "bigip-traffic-map"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Canonical BIG-IP traffic profile and iRules event mapping data"
+repository = "https://github.com/bitwisecook/bigip-traffic-map"
+license = "AGPL-3.0-or-later"
+publish = false
