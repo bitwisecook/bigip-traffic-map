@@ -29,6 +29,12 @@ The original [HUD chain implementation](https://github.com/bitwisecook/tcl-lsp/b
 documents that boundary. The tables here contain no raw device captures or
 vendor binary data.
 
+## Observed traffic
+
+[Lab-019 HTTPS observations](observations/trafficmap-lab-019.md) record two
+backend configurations on one BIG-IP build. Use them as scoped evidence
+when interpreting the profile and event maps.
+
 ## Use a pinned map
 
 A build can consume the Rust source constants, or vendor the three source
